@@ -1,2 +1,2 @@
-# Repository
+# ocean
 구남중학교 김나단 손해인
